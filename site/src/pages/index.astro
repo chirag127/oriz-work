@@ -1,0 +1,16 @@
+---
+import BaseLayout from '~/layouts/BaseLayout.astro';
+
+const planned = ['Interview practice', 'Salary and offer letter basics', 'One page CV checklist for freshers'];
+---
+
+<BaseLayout title="Work: jobs and careers">
+  <main class="mx-auto w-full max-w-4xl px-4 py-8">
+    <h1 class="text-3xl font-bold tracking-tight">Work</h1>
+    <p class="mt-2 text-lg text-muted-foreground">Help with jobs, CVs and careers.</p>
+    <p class="mt-4 text-muted-foreground">Status: coming soon. Planned:</p>
+    <ul class="mt-4 grid gap-4 sm:grid-cols-2">
+      {planned.map((p) => <li class="rounded-lg border p-4">{p}</li>)}
+    </ul>
+  </main>
+</BaseLayout>
