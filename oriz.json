@@ -1,0 +1,16 @@
+{
+  "$schema": "https://oriz.in/oriz.schema.json",
+  "name": "Work",
+  "path": "/work/",
+  "category": "work",
+  "description": "Category work for ORIZ. This repo holds the shared work notes and planning",
+  "status": "live",
+  "icon": "folder",
+  "items": [
+    {
+      "name": ".gitkeep",
+      "path": "/work/.gitkeep/",
+      "status": "planned"
+    }
+  ]
+}
