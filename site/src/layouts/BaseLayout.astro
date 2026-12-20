@@ -1,19 +1,50 @@
 ---
 import '~/styles/global.css';
-import Base from '@chirag127/oriz-shell/BaseLayout.astro';
-import Footer from '@chirag127/oriz-shell/Footer.astro';
-import Header from '@chirag127/oriz-shell/Header.astro';
+import PageFrame from '@chirag127/oriz-shell/PageFrame.astro';
 
 interface Props { title?: string; description?: string }
 const { title = 'Work', description = 'ORIZ work hub: jobs, CVs and careers.' } = Astro.props;
-const nav = [
-  { label: 'Work', href: '/work/' },
+// Astro builds pages at `/` (no base); the site is served under /work/, so give the shell the real path.
+const path = Astro.url.pathname;
+const currentPath = path === '/work/' || path.startsWith('/work/') ? path : `/work${path}`;
+const nav = [{ label: 'Work', href: '/work/' }];
+const tools = [
   { label: 'All tools', href: '/tools/' },
+  { label: 'Guides', href: '/blog/' },
 ];
+const sidebar = {
+  label: 'Work pages',
+  currentPath,
+  groups: [
+    { label: 'Work', items: [{ label: 'Overview', href: '/work/' }] },
+    {
+      label: 'More on Oriz',
+      items: [
+        { label: 'All tools', href: '/tools/' },
+        { label: 'Guides', href: '/blog/' },
+        { label: 'Oriz home', href: '/' },
+      ],
+    },
+  ],
+};
 ---
 
-<Base title={title} description={description} siteName="ORIZ Work" siteUrl="https://oriz.in" jsonLd={[]}>
-  <Header slot="header" name="ORIZ Work" homeHref="/work/" section="Work" nav={nav} />
+<PageFrame
+  title={title}
+  description={description}
+  siteName="ORIZ Work"
+  siteUrl="https://oriz.in"
+  header={{ name: 'ORIZ Work', homeHref: '/work/', section: 'Work', nav, tools, currentPath }}
+  sidebar={sidebar}
+  footer={{
+    name: 'ORIZ Work',
+    blurb: 'Jobs and careers.',
+    sectionTitle: 'Work',
+    links: nav,
+    toolsTitle: 'More on Oriz',
+    tools,
+    credit: 'Guides are not professional advice.',
+  }}
+>
   <slot />
-  <Footer slot="footer" name="ORIZ Work" blurb="Jobs and careers." sectionTitle="Work" links={nav} toolsTitle="Work" tools={[]} more={[]} credit="Guides are not professional advice." />
-</Base>
+</PageFrame>
