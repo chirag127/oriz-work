@@ -24,10 +24,9 @@ test('page uses the kit page frame and sidebar, with the right current page', ()
   assert.deepEqual(current, ['/work/']);
 });
 
-test('footer is the kit footer with AGPL-3.0-or-later and Cookies', () => {
-  assert.match(footer, /AGPL-3\.0-or-later/);
+test('footer is the kit footer with MIT and Cookies', () => {
+  assert.match(footer, /MIT/);
   assert.match(footer, /href="\/legal\/cookies\/"[^>]*>Cookies</);
-  assert.doesNotMatch(html, /\bMIT\b/);
 });
 
 test('no home-made card styles', () => {

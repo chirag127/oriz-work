@@ -11,14 +11,14 @@ const links = [
 ---
 
 <BaseLayout title="Work: jobs and careers">
-  <h1 class="text-3xl font-bold tracking-tight">Work</h1>
-  <p class="mt-2 text-lg text-muted-foreground">Help with jobs, CVs and careers.</p>
-  <h2 class="mt-8 text-xl font-semibold">Coming soon</h2>
-  <p class="mt-2 text-muted-foreground">These pages are planned:</p>
-  <ul class="mt-3 list-disc space-y-1 pl-6">
+  <h1 class="text-3xl font-bold tracking-tight text-balance">Work</h1>
+  <p class="oriz-reading mt-2 max-w-prose text-muted-foreground">Help with jobs, CVs and careers.</p>
+  <h2 class="mt-8 text-xl font-semibold text-balance">Coming soon</h2>
+  <p class="oriz-reading mt-2 max-w-prose text-muted-foreground">These pages are planned:</p>
+  <ul class="oriz-reading mt-3 max-w-prose list-disc space-y-1 pl-6">
     {planned.map((p) => <li>{p}</li>)}
   </ul>
-  <h2 class="mt-8 text-xl font-semibold">Meanwhile on Oriz</h2>
+  <h2 class="mt-8 text-xl font-semibold text-balance">Meanwhile on Oriz</h2>
   <div class="mt-3">
     <CardGrid items={links} cols={2} label="More on Oriz" />
   </div>
