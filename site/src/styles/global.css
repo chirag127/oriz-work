@@ -1,2 +1,175 @@
 @import '@chirag127/oriz-design/globals.css';
 @import '@chirag127/oriz-shell/shell.css';
+
+.work-hub {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.work-hub :where(h1, h2, h3) {
+  text-wrap: balance;
+  scroll-margin-block-start: 1.5rem;
+}
+
+.work-intro {
+  padding: clamp(1.25rem, 3vw, 2rem);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-xl);
+  background: var(--muted);
+}
+
+.work-eyebrow {
+  color: var(--muted-foreground);
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.work-intro h1 {
+  margin-top: 0.5rem;
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: -0.035em;
+}
+
+.work-lead {
+  margin-top: 1rem;
+  font-size: clamp(1.25rem, 2vw, 1.5rem);
+  line-height: 1.4;
+  text-wrap: balance;
+}
+
+.work-summary {
+  max-width: 65ch;
+  margin-top: 0.75rem;
+  color: var(--muted-foreground);
+  line-height: 1.75;
+  text-wrap: pretty;
+}
+
+.work-action {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  min-height: 2.75rem;
+  margin-top: 1.25rem;
+  padding: 0.625rem 1rem;
+  border: 1px solid var(--primary);
+  border-radius: var(--radius-md);
+  background: var(--primary);
+  color: var(--primary-foreground);
+  font-weight: 600;
+}
+
+.work-action:hover {
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+.work-section {
+  margin-top: 2.5rem;
+}
+
+.work-section-heading {
+  margin-bottom: 1rem;
+}
+
+.work-section-heading h2 {
+  margin-top: 0.75rem;
+  font-size: clamp(1.25rem, 2vw, 1.5rem);
+  font-weight: 600;
+}
+
+.work-section-heading p {
+  max-width: 65ch;
+  margin-top: 0.5rem;
+  color: var(--muted-foreground);
+  line-height: 1.65;
+  text-wrap: pretty;
+}
+
+.work-status {
+  display: inline-block;
+  padding: 0.25rem 0.625rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  background: var(--accent);
+  color: var(--accent-foreground);
+  font-size: 0.8125rem;
+  font-weight: 600;
+}
+
+.work-status-planned {
+  background: var(--muted);
+  color: var(--muted-foreground);
+}
+
+.work-planned {
+  padding-top: 2rem;
+  border-top: 1px solid var(--border);
+}
+
+.work-roadmap {
+  display: grid;
+  gap: 1rem;
+}
+
+.work-roadmap li {
+  min-width: 0;
+  padding: 1.25rem;
+  border-inline-start: 3px solid var(--border);
+  background: var(--muted);
+}
+
+.work-roadmap h3 {
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.work-roadmap p {
+  margin-top: 0.5rem;
+  color: var(--muted-foreground);
+  line-height: 1.65;
+}
+
+.work-roadmap span {
+  display: inline-block;
+  margin-top: 1rem;
+  color: var(--muted-foreground);
+  font-size: 0.8125rem;
+  font-weight: 600;
+}
+
+.work-note {
+  margin-top: 2rem;
+  padding: 1.25rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+}
+
+.work-note h2 {
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.work-note p {
+  max-width: 65ch;
+  margin-top: 0.5rem;
+  color: var(--muted-foreground);
+  line-height: 1.65;
+}
+
+.work-hub a {
+  touch-action: manipulation;
+}
+
+.work-hub :where(a, [tabindex]):focus-visible {
+  outline: 2px solid var(--ring);
+  outline-offset: 4px;
+}
+
+@media (min-width: 64rem) {
+  .work-roadmap {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}

@@ -3,23 +3,56 @@ import CardGrid from '@chirag127/oriz-shell/CardGrid.astro';
 import { BookOpenIcon, WrenchIcon } from 'lucide-react';
 import BaseLayout from '~/layouts/BaseLayout.astro';
 
-const planned = ['Interview practice', 'Salary and offer letter basics', 'One page CV checklist for freshers'];
+const planned = [
+  { title: 'Interview practice', description: 'Preparation and practice for interview conversations.' },
+  { title: 'Salary and offer letter basics', description: 'Guidance for understanding an offer before you decide.' },
+  { title: 'One page CV checklist for freshers', description: 'A checklist for preparing a clear, focused first CV.' },
+];
 const links = [
   { title: 'All tools', href: '/tools/', description: 'Free tools that run in your browser.', icon: WrenchIcon, arrow: true },
   { title: 'Guides', href: '/blog/', description: 'Plain how-to guides from across Oriz.', icon: BookOpenIcon, arrow: true },
 ];
 ---
 
-<BaseLayout title="Work: jobs and careers">
-  <h1 class="text-3xl font-bold tracking-tight text-balance">Work</h1>
-  <p class="oriz-reading mt-2 max-w-prose text-muted-foreground">Help with jobs, CVs and careers.</p>
-  <h2 class="mt-8 text-xl font-semibold text-balance">Coming soon</h2>
-  <p class="oriz-reading mt-2 max-w-prose text-muted-foreground">These pages are planned:</p>
-  <ul class="oriz-reading mt-3 max-w-prose list-disc space-y-1 pl-6">
-    {planned.map((p) => <li>{p}</li>)}
-  </ul>
-  <h2 class="mt-8 text-xl font-semibold text-balance">Meanwhile on Oriz</h2>
-  <div class="mt-3">
-    <CardGrid items={links} cols={2} label="More on Oriz" />
+<BaseLayout title="Work: jobs and careers" description="Explore existing Oriz tools and guides, and see which career pages are planned.">
+  <div class="work-hub">
+    <header class="work-intro">
+      <p class="work-eyebrow">Jobs, CVs & careers</p>
+      <h1>Work</h1>
+      <p class="work-lead">Your next step starts with clear information.</p>
+      <p class="work-summary">Career pages are being planned. In the meantime, explore the tools and guides already available across Oriz.</p>
+      <a class="work-action" href="#available">Explore what’s available <span aria-hidden="true">↓</span></a>
+    </header>
+
+    <section class="work-section" aria-labelledby="available">
+      <div class="work-section-heading">
+        <span class="work-status">Available on Oriz</span>
+        <h2 id="available" tabindex="-1">Tools & guides you can open now</h2>
+        <p>These links take you to existing Oriz collections. They are not dedicated career tools.</p>
+      </div>
+      <CardGrid items={links} cols={2} label="Available Oriz collections" />
+    </section>
+
+    <section class="work-section work-planned" aria-labelledby="planned">
+      <div class="work-section-heading">
+        <span class="work-status work-status-planned">Planned · not available yet</span>
+        <h2 id="planned">Career pages ahead</h2>
+        <p>These topics are plans, not working tools or published guides.</p>
+      </div>
+      <ul class="work-roadmap">
+        {planned.map((item) => (
+          <li>
+            <h3>{item.title}</h3>
+            <p>{item.description}</p>
+            <span>Planned</span>
+          </li>
+        ))}
+      </ul>
+    </section>
+
+    <aside class="work-note" aria-label="About this hub">
+      <h2>No CV upload needed</h2>
+      <p>This hub does not collect CVs or job applications. Interview practice, salary guidance and the CV checklist are not available here yet.</p>
+    </aside>
   </div>
 </BaseLayout>
