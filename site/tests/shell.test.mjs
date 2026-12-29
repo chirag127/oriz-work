@@ -25,7 +25,9 @@ test('page uses the kit page frame and sidebar, with the right current page', ()
 });
 
 test('footer is the kit footer with MIT and Cookies', () => {
-  assert.match(footer, /MIT/);
+  assert.match(footer, /href="\/"[^>]*>Oriz home<\/a>/);
+  assert.match(footer, /© \d{4} Oriz by Chirag Singhal\. Open source under/);
+  assert.match(footer, /href="https:\/\/github\.com\/chirag127\/oriz-work"[^>]*>MIT<\/a>/);
   assert.match(footer, /href="\/legal\/cookies\/"[^>]*>Cookies</);
 });
 

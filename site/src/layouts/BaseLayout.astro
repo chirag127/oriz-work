@@ -1,6 +1,6 @@
 ---
 import '~/styles/global.css';
-import PageFrame from '@chirag127/oriz-shell/PageFrame.astro';
+import PageFrame from '@chirag127/oriz-astro/PageFrame.astro';
 
 interface Props { title?: string; description?: string }
 const { title = 'Work', description = 'ORIZ work hub: jobs, CVs and careers.' } = Astro.props;
@@ -34,9 +34,18 @@ const sidebar = {
   description={description}
   siteName="ORIZ Work"
   siteUrl="https://oriz.in"
-  header={{ name: 'ORIZ Work', homeHref: '/work/', section: 'Work', nav, tools, currentPath }}
+  header={{ name: 'ORIZ Work', homeHref: '/work/', nav, tools, currentPath }}
   sidebar={sidebar}
   footer={{
+    home: { label: 'Oriz home', href: '/' },
+    copyright: `© ${new Date().getFullYear()} Oriz by Chirag Singhal. Open source under `,
+    sourceHref: 'https://github.com/chirag127/oriz-work',
+    legal: [
+        { label: 'Privacy policy', href: '/legal/privacy/' },
+        { label: 'Terms of use', href: '/legal/terms/' },
+        { label: 'Cookies', href: '/legal/cookies/' },
+      ],
+      license: 'MIT',
     name: 'ORIZ Work',
     blurb: 'Jobs and careers.',
     sectionTitle: 'Work',
