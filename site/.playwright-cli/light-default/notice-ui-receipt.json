@@ -1,0 +1,11 @@
+{
+  "name": "work",
+  "canonical": "https://oriz.in/work/",
+  "light": true,
+  "startupWrites": [],
+  "href": "/work/THIRD_PARTY_NOTICES.txt",
+  "status": 200,
+  "noticeSha256": "a7520bbf3df21f4c18eb97ffe36fe46f63ec3d54f94d5cd40a2045c99a38eda1",
+  "matchesFile": true,
+  "pass": true
+}

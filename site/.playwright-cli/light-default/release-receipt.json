@@ -1,0 +1,72 @@
+{
+  "name": "work",
+  "out": "C:\\ws\\repos\\own\\public\\oriz-site\\subs\\oriz-work\\site\\out",
+  "build": "pass",
+  "test": {
+    "command": "node --test tests/shell.test.mjs",
+    "status": 0,
+    "signal": null,
+    "tail": "✔ header is the kit header with no pills and nothing sticky (1.3169ms)\n✔ page uses the kit page frame and sidebar, with the right current page (0.926ms)\n✔ footer is the kit footer with MIT and Cookies (0.3569ms)\n✔ no home-made card styles (1.3088ms)\n✔ kit button classes are generated in the CSS (3.614ms)\nℹ tests 5\nℹ suites 0\nℹ pass 5\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 355.0493\n"
+  },
+  "files": 7,
+  "treeSha256": "99f0ca51f82541e40c8023a18ccf4ddd611ec18eaa440a722874406d5856fdf9",
+  "noticeSha256": "ddba40cbd0c6628bcd308d545f3b76f4c6a112451da9c511d1b2a7a690dd6a35",
+  "inventory": [
+    {
+      "file": ".gitkeep",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "THIRD_PARTY_NOTICES.txt",
+      "sha256": "ddba40cbd0c6628bcd308d545f3b76f4c6a112451da9c511d1b2a7a690dd6a35"
+    },
+    {
+      "file": "index.html",
+      "sha256": "f516e0fe4513e326081ff3170b577edd75dc5ea0d42ac53704aade032821b5f9"
+    },
+    {
+      "file": "work/_astro/client.BAz-NuVa.js",
+      "sha256": "da85546ee50ac652c8cb079eae1cd206daf6a226900601e7a609df2bc2e89d89"
+    },
+    {
+      "file": "work/_astro/command-palette.DU_CPc4p.js",
+      "sha256": "63a452a0f433ddd2830caeb2fd01041ea3d1213b37c551b925feb91fd5a720b8"
+    },
+    {
+      "file": "work/_astro/index.2F0u3vbS.css",
+      "sha256": "0e860a8095a2df83763779e6e3328986d5babfb2c5dc606e3e2da60588df3677"
+    },
+    {
+      "file": "work/_astro/react-dom.CgtijkOq.js",
+      "sha256": "c9017dc210909c12a8aca59b025c18ff17b36f4ba84101fa4fb2aca8ae06d137"
+    }
+  ],
+  "pages": [
+    {
+      "file": "index.html",
+      "canonical": "https://oriz.in/work/",
+      "initializer": true,
+      "header": true,
+      "main": true,
+      "footer": true,
+      "noticeLink": true,
+      "assets": [
+        "/work/_astro/index.2F0u3vbS.css"
+      ],
+      "missing": []
+    }
+  ],
+  "stagePriority": [
+    "out"
+  ],
+  "checks": {
+    "indexCanonical": true,
+    "pages": true,
+    "notice": true,
+    "priority": true
+  },
+  "noticePostbuild": {
+    "sourceOutputEqual": true,
+    "reason": "Reviewed AriaKit attribution aligned to settled Watch Order notice and copied after build"
+  }
+}
